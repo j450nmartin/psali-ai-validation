@@ -1,0 +1,50 @@
+{
+  "clean_accept": {
+    "FunctionCode": "I",
+    "NPA": "206",
+    "CallingNr": "5551234",
+    "HouseNumber": "1500",
+    "StreetName": "Pine",
+    "StreetSuffix": "ST",
+    "CommunityName": "Seattle",
+    "State": "WA",
+    "ZipCode": "98101"
+  },
+  "needs_normalization": {
+    "FunctionCode": "I",
+    "HouseNumber": "100",
+    "StreetName": "broadway",
+    "StreetSuffix": "Av",
+    "PostDir": "East",
+    "CommunityName": "seattle",
+    "State": "WA",
+    "ZipCode": "98102"
+  },
+  "needs_review": {
+    "FunctionCode": "I",
+    "HouseNumber": "99999",
+    "StreetName": "Pine",
+    "StreetSuffix": "ST",
+    "CommunityName": "Seattle",
+    "State": "WA",
+    "ZipCode": "98101"
+  },
+  "reject_no_match": {
+    "FunctionCode": "I",
+    "HouseNumber": "123",
+    "StreetName": "Nonexistent",
+    "StreetSuffix": "ST",
+    "CommunityName": "Nowhere",
+    "State": "WA",
+    "ZipCode": "98101"
+  },
+  "reject_bad_input": {
+    "FunctionCode": "Z",
+    "HouseNumber": "123",
+    "StreetName": "Pine",
+    "StreetSuffix": "ST",
+    "CommunityName": "Seattle",
+    "State": "wa",
+    "ZipCode": "9810A"
+  }
+}

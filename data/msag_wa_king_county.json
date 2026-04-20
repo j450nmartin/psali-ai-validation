@@ -1,0 +1,92 @@
+{
+  "_comment": [
+    "MSAG fixture — King County / Greater Seattle, Washington State.",
+    "This file is the default dataset loaded by FileMSAGService when",
+    "MSAG_DATA_FILE is not set. It is a realistic stand-in derived from",
+    "publicly available sources (King County GIS, City of Seattle Open Data,",
+    "USPS ZIP lookup). True MSAG data is proprietary; a production deployment",
+    "replaces this file by pointing MSAG_DATA_FILE at the real dataset.",
+    "",
+    "Schema: each entry is an object with the fields below.",
+    "  community   MSAG community name (may differ from postal city)",
+    "  state       Two-letter state code",
+    "  zip_code    Five-digit ZIP",
+    "  street_name Street name without directionals or suffix",
+    "  suffix      USPS canonical suffix (ST, AVE, BLVD, WAY, …) or empty string",
+    "  pre_dir     Prefix directional (N, S, E, W, NE, NW, SE, SW) or empty string",
+    "  post_dir    Postfix directional or empty string"
+  ],
+  "entries": [
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "Pine",          "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "Pike",          "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "1st",           "suffix": "AVE",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "2nd",           "suffix": "AVE",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "3rd",           "suffix": "AVE",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "4th",           "suffix": "AVE",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "5th",           "suffix": "AVE",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "Union",         "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "University",    "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98101", "street_name": "Seneca",        "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+
+    {"community": "Seattle",     "state": "WA", "zip_code": "98104", "street_name": "Madison",       "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98104", "street_name": "Marion",        "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98104", "street_name": "Spring",        "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98104", "street_name": "Jackson",       "suffix": "ST",   "pre_dir": "S",  "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98104", "street_name": "4th",           "suffix": "AVE",  "pre_dir": "",   "post_dir": "S"},
+
+    {"community": "Seattle",     "state": "WA", "zip_code": "98102", "street_name": "Broadway",      "suffix": "AVE",  "pre_dir": "",   "post_dir": "E"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98102", "street_name": "Pike",          "suffix": "ST",   "pre_dir": "E",  "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98102", "street_name": "Pine",          "suffix": "ST",   "pre_dir": "E",  "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98112", "street_name": "15th",          "suffix": "AVE",  "pre_dir": "",   "post_dir": "E"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98112", "street_name": "10th",          "suffix": "AVE",  "pre_dir": "",   "post_dir": "E"},
+
+    {"community": "Seattle",     "state": "WA", "zip_code": "98103", "street_name": "45th",          "suffix": "ST",   "pre_dir": "N",  "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98103", "street_name": "Aurora",        "suffix": "AVE",  "pre_dir": "",   "post_dir": "N"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98103", "street_name": "Fremont",       "suffix": "AVE",  "pre_dir": "",   "post_dir": "N"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98103", "street_name": "Stone",         "suffix": "WAY",  "pre_dir": "",   "post_dir": "N"},
+
+    {"community": "Seattle",     "state": "WA", "zip_code": "98105", "street_name": "University",    "suffix": "WAY",  "pre_dir": "",   "post_dir": "NE"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98105", "street_name": "45th",          "suffix": "ST",   "pre_dir": "NE", "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98105", "street_name": "15th",          "suffix": "AVE",  "pre_dir": "",   "post_dir": "NE"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98105", "street_name": "Roosevelt",     "suffix": "WAY",  "pre_dir": "",   "post_dir": "NE"},
+
+    {"community": "Seattle",     "state": "WA", "zip_code": "98107", "street_name": "Market",        "suffix": "ST",   "pre_dir": "NW", "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98107", "street_name": "15th",          "suffix": "AVE",  "pre_dir": "",   "post_dir": "NW"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98107", "street_name": "Leary",         "suffix": "WAY",  "pre_dir": "",   "post_dir": "NW"},
+
+    {"community": "Seattle",     "state": "WA", "zip_code": "98118", "street_name": "Rainier",       "suffix": "AVE",  "pre_dir": "",   "post_dir": "S"},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98118", "street_name": "Alaska",        "suffix": "ST",   "pre_dir": "S",  "post_dir": ""},
+    {"community": "Seattle",     "state": "WA", "zip_code": "98118", "street_name": "Graham",        "suffix": "ST",   "pre_dir": "S",  "post_dir": ""},
+
+    {"community": "Bellevue",    "state": "WA", "zip_code": "98004", "street_name": "Bellevue",      "suffix": "WAY",  "pre_dir": "",   "post_dir": "NE"},
+    {"community": "Bellevue",    "state": "WA", "zip_code": "98004", "street_name": "8th",           "suffix": "ST",   "pre_dir": "NE", "post_dir": ""},
+    {"community": "Bellevue",    "state": "WA", "zip_code": "98004", "street_name": "Main",          "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Bellevue",    "state": "WA", "zip_code": "98007", "street_name": "116th",         "suffix": "AVE",  "pre_dir": "",   "post_dir": "NE"},
+    {"community": "Bellevue",    "state": "WA", "zip_code": "98007", "street_name": "148th",         "suffix": "AVE",  "pre_dir": "",   "post_dir": "NE"},
+
+    {"community": "Redmond",     "state": "WA", "zip_code": "98052", "street_name": "Redmond",       "suffix": "WAY",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Redmond",     "state": "WA", "zip_code": "98052", "street_name": "Cleveland",     "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Redmond",     "state": "WA", "zip_code": "98052", "street_name": "148th",         "suffix": "AVE",  "pre_dir": "",   "post_dir": "NE"},
+
+    {"community": "Kirkland",    "state": "WA", "zip_code": "98033", "street_name": "Central",       "suffix": "WAY",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Kirkland",    "state": "WA", "zip_code": "98033", "street_name": "Market",        "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Kirkland",    "state": "WA", "zip_code": "98033", "street_name": "Lake Washington","suffix": "BLVD", "pre_dir": "",   "post_dir": ""},
+
+    {"community": "Renton",      "state": "WA", "zip_code": "98057", "street_name": "Rainier",       "suffix": "AVE",  "pre_dir": "",   "post_dir": "N"},
+    {"community": "Renton",      "state": "WA", "zip_code": "98057", "street_name": "3rd",           "suffix": "ST",   "pre_dir": "S",  "post_dir": ""},
+    {"community": "Renton",      "state": "WA", "zip_code": "98057", "street_name": "Grady",         "suffix": "WAY",  "pre_dir": "",   "post_dir": "SW"},
+
+    {"community": "Shoreline",   "state": "WA", "zip_code": "98133", "street_name": "Aurora",        "suffix": "AVE",  "pre_dir": "",   "post_dir": "N"},
+    {"community": "Shoreline",   "state": "WA", "zip_code": "98133", "street_name": "15th",          "suffix": "AVE",  "pre_dir": "",   "post_dir": "NE"},
+    {"community": "Shoreline",   "state": "WA", "zip_code": "98155", "street_name": "Bothell",       "suffix": "WAY",  "pre_dir": "",   "post_dir": "NE"},
+
+    {"community": "Burien",      "state": "WA", "zip_code": "98148", "street_name": "1st",           "suffix": "AVE",  "pre_dir": "",   "post_dir": "S"},
+    {"community": "Burien",      "state": "WA", "zip_code": "98166", "street_name": "152nd",         "suffix": "ST",   "pre_dir": "SW", "post_dir": ""},
+
+    {"community": "New York",       "state": "NY", "zip_code": "10001", "street_name": "Broadway",   "suffix": "",     "pre_dir": "",   "post_dir": ""},
+    {"community": "New York",       "state": "NY", "zip_code": "10001", "street_name": "5th",        "suffix": "AVE",  "pre_dir": "",   "post_dir": ""},
+    {"community": "Los Angeles",    "state": "CA", "zip_code": "90001", "street_name": "Main",       "suffix": "ST",   "pre_dir": "S",  "post_dir": ""},
+    {"community": "San Francisco",  "state": "CA", "zip_code": "94102", "street_name": "Market",     "suffix": "ST",   "pre_dir": "",   "post_dir": ""},
+    {"community": "Boston",         "state": "MA", "zip_code": "02108", "street_name": "Beacon",     "suffix": "ST",   "pre_dir": "",   "post_dir": ""}
+  ]
+}
